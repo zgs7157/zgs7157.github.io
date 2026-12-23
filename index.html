@@ -259,11 +259,23 @@
           <h3>KC-Key</h3>
           <span class="lang">C#</span>
         </div>
-        <p>给文件加密码的 Windows 小工具：AES-256-CBC + PBKDF2-HMAC-SHA256（15 万次迭代）密码派生，加密后后缀变 .KC（旧版 .KFC 一样能解），解密必须输原密码；密码不存明文、文件被改一字节即拒绝解密，改后缀也照样认得出。单文件 exe、零依赖、带右键菜单与安装包；双击 .KC/.KFC 只输一次密码即用 OmniView 打开，关闭查看器后自动重新上锁。</p>
+        <p>给文件加密码的 Windows 小工具：AES-256-CBC + PBKDF2-HMAC-SHA256（15 万次迭代）密码派生，加密后后缀变 .KC（旧版 .KFC 一样能解），解密必须输原密码；密码不存明文、文件被改一字节即拒绝解密，改后缀也照样认得出。单文件 exe、零依赖、带右键菜单与安装包；双击 .KC/.KFC 只输一次密码即用 OmniView 打开，关闭查看器后自动重新上锁；每次打开先弹启动选择框，可选图形化界面版或命令行版 KC CLI。</p>
         <div class="card-links">
           <a href="https://github.com/zgs7157/KC-Key/releases/latest" target="_blank" rel="noopener">下载安装包 ↗</a>
           <a class="alt" href="https://kc-key.pages.dev/" target="_blank" rel="noopener">官网 ↗</a>
           <a class="alt" href="https://github.com/zgs7157/KC-Key" target="_blank" rel="noopener">源码仓库</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-top">
+          <h3>KC CLI</h3>
+          <span class="lang">C#</span>
+        </div>
+        <p>KC-Key 的命令行版：单文件 kc.exe，与 KC-Key 同一加密格式（.KC / .KFC 通用、双向互通），Windows CMD 与 PowerShell 都能用。支持 enc / dec 批量加解密、--hide 隐藏原文件名、open 临时解锁（关闭查看器后自动重新上锁）、info 查看文件头、gen 生成强密码与 kc&gt; 交互模式。</p>
+        <div class="card-links">
+          <a href="https://github.com/zgs7157/KC-CLI/releases/latest" target="_blank" rel="noopener">下载 kc.exe ↗</a>
+          <a class="alt" href="https://github.com/zgs7157/KC-CLI" target="_blank" rel="noopener">源码仓库</a>
         </div>
       </article>
 
